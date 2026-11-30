@@ -65,9 +65,6 @@ ram.runtime = "400M"
     [resources.permissions]
     main.url = "/"
     main.auth_header = false
-
-    api.url = "/api/"
-    api.auth_header = false
     
     admin.url ="/admin"
     admin.allowed = "admins"
