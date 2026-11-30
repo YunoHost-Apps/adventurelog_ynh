@@ -63,8 +63,11 @@ ram.runtime = "400M"
     [resources.install_dir]
 
     [resources.permissions]
-    main.url = "/*"
+    main.url = "/"
     main.auth_header = false
+
+    paths.url = "/*"
+    paths.auth_header = false
     
     admin.url ="/admin"
     admin.allowed = "admins"
