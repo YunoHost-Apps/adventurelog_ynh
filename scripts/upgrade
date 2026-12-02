@@ -64,8 +64,6 @@ fi
     ynh_exec_as_app python3 -m venv "$install_dir/.venv"
     ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/pip" install --upgrade pip uv
     ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/uv" venv --python 3.13 --seed --clear
-    # Temporary fix because of an upgrade of djangorestframework breaking migration
-    ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/pip" install djangorestframework==3.16.1
     ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/pip" install -r "$install_dir"/backend/server/requirements.txt
     ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/python" backend/server/manage.py collectstatic --noinput --verbosity 2
     ynh_hide_warnings ynh_exec_as_app "$install_dir/.venv/bin/python" backend/server/manage.py migrate
